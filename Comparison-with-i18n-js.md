@@ -1,4 +1,4 @@
-I.js is much simpler than i18n-js. On purpose, it is created to support only scoped translations and simple templates with mustaches. Users who need more complex solutions (support for pluralization; dates and numbers formatting; currencies; etc.) should use those instead.
+I.js is much simpler than [i18n-js](https://github.com/fnando/i18n-js). On purpose, it is created to support only scoped translations and simple templates with mustaches. Users who need more complex solutions (support for pluralization; dates and numbers formatting; currencies; etc.) should use those instead.
 
 That said, I.js is designed to be similar to i18n-js.
 
