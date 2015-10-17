@@ -3,9 +3,9 @@ I.js is much simpler than i18n-js. On purpose, it is created to support only sco
 That said, I.js is designed to be similar to i18n-js.
 
 While in i18n-js, the resources must be placed inside its object **translations**; in I.js the resources must be placed inside its object **regional**. They both:
+* refer to a property called "locale"
 * offer a function call "t"; that returns a translation, given a key
 * support mustaches {{ }}
-* refer to a property called "locale"
 
 ```js
 _.extend(I.regional, {
