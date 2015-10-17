@@ -1,4 +1,4 @@
-The I.js library has no opinion about how the regional settings are loaded. The only important thing, is that the **I.regional** object must be extended with the desired languages. The keys of the I.regional object must match the **I.locale** value. For example, if I.locale == "en-us"; when calling the translate function I.t, the resources are taken from I.regional["en-us"].
+The I.js library has no opinion about how the regional settings are loaded. The only important thing, is that the **I.regional** object must be extended with the desired languages. The keys of the I.regional object must match the **I.locale** value. For example, if I.locale == "en-us"; when calling the translate function **I.t**, the resources are taken from I.regional["en-us"].
 
 If not possible, I.js displays user friendly error messages.
 
