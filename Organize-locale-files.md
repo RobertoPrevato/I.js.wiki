@@ -26,3 +26,5 @@ _.extend(I.regional, {
   }
 });
 ```
+
+In order to ensure scalability, the server side should be designed to return only the texts in the required language to its clients.
